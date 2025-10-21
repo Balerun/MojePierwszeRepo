@@ -1,0 +1,2 @@
+To jest nowa funkcja w moim projekcie.
+Tutaj będą testowe zmiany.
