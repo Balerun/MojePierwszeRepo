@@ -1,1 +1,1 @@
-README.md
+praca została wykonana samodzielnie.
